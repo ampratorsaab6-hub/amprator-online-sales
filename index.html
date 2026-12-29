@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amprator Online Sales</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#111;font-family:Arial,sans-serif}
+header{background:#000;color:#fff;padding:22px 15px;text-align:center}
+.logo{font-size:27px;font-weight:bold;letter-spacing:2px}
+nav{padding:15px;text-align:center;border-bottom:1px solid #ddd}
+button{cursor:pointer;padding:10px 17px;border:1px solid #111;background:#fff;color:#111}
+.hero{background:#111;color:white;text-align:center;padding:65px 15px}
+.hero h1{font-size:35px;margin:0 0 15px}
+.hero p{font-size:17px}
+.section{padding:35px 18px;text-align:center}
+.product{max-width:450px;margin:20px auto;border:1px solid #ddd;padding:20px}
+.photo{height:260px;background:#eee;display:flex;align-items:center;justify-content:center;color:#555}
+.price{font-size:25px;font-weight:bold;margin:15px}
+select{padding:12px;width:100%;margin:10px 0}
+.order{display:block;background:#000;color:#fff;text-decoration:none;padding:15px;margin-top:15px}
+footer{background:#000;color:#fff;text-align:center;padding:25px}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">AMPRATOR</div>
+<p>ONLINE SALES</p>
+</header>
+
+<nav>
+<button onclick="setLang('en')">English</button>
+<button onclick="setLang('ps')">پښتو</button>
+</nav>
+
+<section class="hero">
+<h1 id="heading">Elegance Without Borders</h1>
+<p id="intro">Discover beautiful fashion from Afghanistan and beyond.</p>
+</section>
+
+<section class="section">
+<h2 id="products">Our Collection</h2>
+<div class="product">
+<div class="photo" id="photo">
+Product Photo
+</div>
+<h2 id="productName">Original Indian Velvet Suit</h2>
+<p id="description">Unstitched suit with shirt, trousers and dupatta. Custom stitching available.</p>
+<div class="price">2,000 AFN</div>
+
+<select id="color">
+<option>Color 1</option>
+<option>Color 2</option>
+<option>Color 3</option>
+<option>Color 4</option>
+<option>Color 5</option>
+</select>
+
+<a class="order" id="order"
+href="https://wa.me/93729324120?text=Hello%2C%20I%20want%20to%20order%20the%20Indian%20velvet%20suit."
+target="_blank">
+Order on WhatsApp
+</a>
+</div>
+</section>
+
+<section class="section">
+<h2 id="delivery">Delivery Available</h2>
+<p id="deliveryText">Delivery to all 34 provinces of Afghanistan. Delivery charges are separate.</p>
+</section>
+
+<footer>
+<h2>AMPRATOR ONLINE SALES</h2>
+<p>Elegance Without Borders</p>
+<p>WhatsApp: +93 729 324 120</p>
+</footer>
+
+<script>
+function setLang(lang){
+if(lang==='ps'){
+document.documentElement.lang='ps';
+document.documentElement.dir='rtl';
+document.getElementById('heading').innerText='ښکلا بې له پولو';
+document.getElementById('intro').innerText='له افغانستان او نړۍ څخه ښکلې جامې ومومئ.';
+document.getElementById('products').innerText='زموږ ټولګه';
+document.getElementById('productName').innerText='اصلي هندي بخملی سوټ';
+document.getElementById('description').innerText='ناګنډل شوې جوړه، کمیس، پرتوګ او ټیکری لري. ستاسو د خوښې ګنډل هم شته.';
+document.getElementById('delivery').innerText='د لېږد خدمت';
+document.getElementById('deliveryText').innerText='د افغانستان ټولو ۳۴ ولایتونو ته ډلیوري لرو. د ډلیورۍ لګښت جلا دی.';
+document.getElementById('order').innerText='په واټساپ فرمایش ورکړئ';
+document.getElementById('photo').innerText='د محصول عکس';
+}else{
+document.documentElement.lang='en';
+document.documentElement.dir='ltr';
+document.getElementById('heading').innerText='Elegance Without Borders';
+document.getElementById('intro').innerText='Discover beautiful fashion from Afghanistan and beyond.';
+document.getElementById('products').innerText='Our Collection';
+document.getElementById('productName').innerText='Original Indian Velvet Suit';
+document.getElementById('description').innerText='Unstitched suit with shirt, trousers and dupatta. Custom stitching available.';
+document.getElementById('delivery').innerText='Delivery Available';
+document.getElementById('deliveryText').innerText='Delivery to all 34 provinces of Afghanistan. Delivery charges are separate.';
+document.getElementById('order').innerText='Order on WhatsApp';
+document.getElementById('photo').innerText='Product Photo';
+}
+}
+</script>
+</body>
+</html>
